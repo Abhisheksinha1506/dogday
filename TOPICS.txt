@@ -2,7 +2,6 @@ adventure
 dog
 point-and-click
 retro
-fan-game
 browser-game
 html5-canvas
 javascript

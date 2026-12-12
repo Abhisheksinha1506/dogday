@@ -1,3 +1,3 @@
-# Build plan — Alley Fetch tribute
+# Build plan — Alley Fetch
 
 Game payload absent.

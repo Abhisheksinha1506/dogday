@@ -81,7 +81,7 @@
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 32px monospace'; ctx.textAlign = 'center';
     ctx.fillText('ALLEY FETCH', 320, 150);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('Unofficial fan game', 320, 176);
+    ctx.fillText('A dog, a key and a tennis ball', 320, 176);
     ctx.fillStyle = '#eceff1';
     ['Click to walk & interact · drag items onto targets', 'Right-click for menu · bottom tabs switch modes', 'ALLEY: escape the yard · HIDE: evade the mailman · ARCADE: fetch!'].forEach((l, i) => ctx.fillText(l, 320, 250 + i * 24));
     ctx.fillStyle = '#66bb6a'; ctx.fillText('CLICK TO START', 320, 360);

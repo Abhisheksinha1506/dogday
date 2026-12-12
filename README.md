@@ -4,7 +4,7 @@
 
 A dog, an alley, a key and a tennis ball: point-and-click escape, hide-and-seek and fetch.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://alley-fetch.vercel.app
 

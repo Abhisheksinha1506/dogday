@@ -1,5 +1,8 @@
 adventure
-point-and-click
 dog
+point-and-click
 retro
-asylum
+fan-game
+browser-game
+html5-canvas
+javascript

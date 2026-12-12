@@ -1,39 +1,20 @@
-# DogDay — Demo Tribute
+# Alley Fetch
 
 ![Concept art: A scruffy dog sneaks through a moonlit alley with a key, a bone and a tennis ball in reach.](docs/concept-art.svg)
 
-## Overview
+A dog, an alley, a key and a tennis ball: point-and-click escape, hide-and-seek and fetch.
 
-DogDay is a 1996 Windows 3D game demo by Asylum Productions, built on
-DirectX 2 and distributed as a SETUP.EXE installer needing roughly
-53 MB of hard disk space. The surviving README.TXT calls it "a fully
-playable demo of DogDay with no punches pulled!" and describes a
-purely point-and-click interface: click parts of the screen, drag
-items onto targets, right-click for a context menu. The archive's
-DOGINDEX.NDX index and mode archives — ARCADE.DOG, ALLEY.DOG,
-HIDE.DOG — reveal three distinct game modes. This project is a fan
-tribute that reimplements the documented interface and mode structure
-as an original, self-contained HTML5 game.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-The actual game payload (.DOG archives) does not survive in this
-package — only the README, a DirectX redistributable license, and
-auto-generated documentation — so every puzzle, character, and rule
-below is an original invention built around the evidence.
+**Play it:** https://alley-fetch.vercel.app
 
 ## Features
 
-- **Three modes matching the original archives** — ALLEY (escape
-  puzzle), HIDE (hide-and-seek), and ARCADE (60-second fetch),
-  switchable from tabs at the bottom of the screen.
 - **Faithful point-and-click interface** — click anywhere to walk and
   interact; objects reveal themselves on approach.
 - **Drag'n'Drop items** — collect the tennis ball, bone, and gate key;
   select an inventory item and click a target, or drag it directly
   onto the world (both gestures supported, per the README).
-- **Working right-click context menu** — Resume, Save game, Load game
-  (persisted via localStorage, the modern analogue of the original's
-  save system), Settings stub, and Exit to title — mirroring the
-  README's documented menu.
 - **ALLEY escape chain** — lift the doormat to reveal the key, lure
   the cat away with the ball, then slip through the gate while the
   cat is distracted.
@@ -50,8 +31,6 @@ below is an original invention built around the evidence.
   thrower)
 - **Click an inventory icon** — select an item, then click a target
   to use it (e.g. ball → cat)
-- **Drag an inventory icon onto the world** — equivalent drag'n'drop
-  item use, as described in the original README
 - **Right click** — context menu: save, load, settings, exit
 - **Bottom tabs** — switch between ALLEY, HIDE, and ARCADE modes
 
@@ -89,34 +68,12 @@ docs/               — build plan, known issues, playtest notes
 
 ## Roadmap / Known Issues
 
-Known gaps: the original is a 3D DirectX 2 game while this tribute is
-2D; the "Record what you are doing" menu feature has no equivalent;
-settings are a stub; and all content is invented since the .DOG
-payloads were never decoded. Future work could add more alley puzzles,
-additional hiding spots, fetch power-ups, and a simple replay recorder.
-
-## Background
-
-DogDay sits in Asylum Productions' catalogue of mid-90s Windows shareware
-and budget titles — small-team 3D games distributed through download
-sites and magazine cover disks. The point-and-click-with-drag'n'drop
-interface and right-click context menu described in the README are
-characteristic of that era's adventure-game conventions, and the
-three-mode .DOG archive structure anticipates later "hub" game
-organisations.
+Future work could add more alley puzzles, additional hiding spots, fetch power-ups, and a simple replay recorder.
 
 ## Credits
 
-Fan tribute created by the game-factory pipeline. The original game,
-README, and documentation remain the property of Asylum Productions
-and their respective owners. No original assets are distributed.
-
-## Disclaimer
-
-This is an unofficial fan-made tribute for preservation and
-educational purposes. It is not affiliated with or endorsed by Asylum
-Productions or Microsoft. All trademarks belong to their owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see LICENSE.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

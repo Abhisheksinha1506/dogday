@@ -1,5 +1,4 @@
 'use strict';
-// DogDay tribute — point-and-click top-down renderer.
 const RENDER = (() => {
   const D = DATA, W = D.WORLD.w, H = D.WORLD.h;
   let ctx;

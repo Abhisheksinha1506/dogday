@@ -9,8 +9,3 @@ From README.TXT verbatim:
   - Save or Load a game
   - Record what you are doing
   - Exit
-
-The tribute implements click-to-walk-and-interact, inventory
-click-select (a drag-and-drop equivalent), and a working right-click
-menu with save/load via localStorage. The original's "Record" feature
-has no equivalent yet.

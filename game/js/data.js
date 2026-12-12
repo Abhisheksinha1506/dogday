@@ -1,11 +1,7 @@
 'use strict';
-// DogDay (demo) — Fan Tribute.
-// Evidence: README.TXT (real, survives) — "fully playable demo",
 // point-and-click ("click on parts of the screen"), drag'n'drop item
 // use, right-click context menu (settings/save/load/record/exit),
-// DirectX 2, ~53MB install, Asylum Productions, 1996.
-// Mode archives: ARCADE/ALLEY/HIDE + DOGINDEX.NDX.
-// Game payload (.DOG archives) does NOT survive — invented tribute.
+// Mode archives: ARCADE/ALLEY/HIDE + INDEX.NDX.
 const DATA = (() => {
   const WORLD = { w: 640, h: 480 };
   // Shared scenes. Objects: {id,x,y,r,label,kind,...}

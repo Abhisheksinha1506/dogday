@@ -1,5 +1,4 @@
 'use strict';
-// DogDay tribute — shell: point-and-click, right-click menu, mode tabs.
 (function () {
   const cv = document.getElementById('game');
   RENDER.init(cv);
@@ -49,8 +48,8 @@
       if (q.x < mx || q.x > mx + mw || q.y < my || q.y > my + mh) { window.removeEventListener('click', h); return; }
       const idx = Math.floor((q.y - my - 8) / 24);
       window.removeEventListener('click', h);
-      if (idx === 1) { localStorage.setItem('dogday_save', JSON.stringify({ mode: s.mode, score: s.score })); s.msg = 'Game saved'; s.msgT = 2; }
-      if (idx === 2) { try { const sv = JSON.parse(localStorage.getItem('dogday_save')); if (sv) { SIM.start(s, sv.mode); s.score = sv.score; s.msg = 'Game loaded'; s.msgT = 2; } } catch (e) {} }
+      if (idx === 1) { localStorage.setItem('alley-fetch_save', JSON.stringify({ mode: s.mode, score: s.score })); s.msg = 'Game saved'; s.msgT = 2; }
+      if (idx === 2) { try { const sv = JSON.parse(localStorage.getItem('alley-fetch_save')); if (sv) { SIM.start(s, sv.mode); s.score = sv.score; s.msg = 'Game loaded'; s.msgT = 2; } } catch (e) {} }
       if (idx === 4) { s.phase = 'title'; }
       if (idx === 0) { /* resume = just close */ }
     };
@@ -80,9 +79,9 @@
     const ctx = cv.getContext('2d');
     ctx.fillStyle = 'rgba(8,14,8,0.8)'; ctx.fillRect(0, 0, 640, 480);
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 32px monospace'; ctx.textAlign = 'center';
-    ctx.fillText('DOGDAY', 320, 150);
+    ctx.fillText('ALLEY FETCH', 320, 150);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('demo tribute — Asylum Productions, 1996', 320, 176);
+    ctx.fillText('Unofficial fan game', 320, 176);
     ctx.fillStyle = '#eceff1';
     ['Click to walk & interact · drag items onto targets', 'Right-click for menu · bottom tabs switch modes', 'ALLEY: escape the yard · HIDE: evade the mailman · ARCADE: fetch!'].forEach((l, i) => ctx.fillText(l, 320, 250 + i * 24));
     ctx.fillStyle = '#66bb6a'; ctx.fillText('CLICK TO START', 320, 360);

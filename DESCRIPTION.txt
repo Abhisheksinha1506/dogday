@@ -1,1 +1,1 @@
-Fan tribute to the 1996 Asylum point-and-click dog demo: ALLEY escape, HIDE seek, and ARCADE fetch modes.
+A dog, an alley, a key and a tennis ball: point-and-click escape, hide-and-seek and fetch.

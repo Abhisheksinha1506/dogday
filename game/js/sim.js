@@ -1,5 +1,4 @@
 'use strict';
-// DogDay tribute — point-and-click adventure sim (3 modes).
 const SIM = (() => {
   const D = DATA, W = D.WORLD;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));

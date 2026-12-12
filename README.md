@@ -1,5 +1,7 @@
 # DogDay — Demo Tribute
 
+![Concept art: A scruffy dog sneaks through a moonlit alley with a key, a bone and a tennis ball in reach.](docs/concept-art.svg)
+
 ## Overview
 
 DogDay is a 1996 Windows 3D game demo by Asylum Productions, built on
